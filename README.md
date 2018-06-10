@@ -42,7 +42,7 @@ just use *dconf* to set *org.rastersoft.panther.show-at-top* to *false*.
 
 ## Contacting the author
 
-Created by Raster Software Vigo (rastersoft) 
-rastersoft@gmail.com
-http://www.rastersoft.com 
+Created by Raster Software Vigo (rastersoft)  
+rastersoft@gmail.com  
+http://www.rastersoft.com  
 https://gitlab.com/rastersoft/panther_launcher
